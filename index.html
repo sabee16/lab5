@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event handling playground</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>Event handling </h1>
+      <p class="tagline">click, hover, type, submit — try it out</p>
+    </header>
+
+    <section class="card" id="click-section">
+      <h2>1. Click</h2>
+      <p>Click the button (or the card) to bump the counter.</p>
+      <div class="click-area">
+        <button type="button" id="click-btn" class="bump-btn">Bump it</button>
+        <span id="click-count" class="count">0</span>
+      </div>
+    </section>
+
+    <section class="card" id="hover-section">
+      <h2>2. Hover</h2>
+      <p>Hover over the box — it follows your cursor and changes color.</p>
+      <div class="hover-zone" id="hover-zone">
+        <span id="hover-xy">move over me</span>
+      </div>
+    </section>
+
+    <section class="card" id="key-section">
+      <h2>3. Keypress</h2>
+      <p>Focus the input and type. Last key and code show below.</p>
+      <div class="key-area">
+        <input type="text" id="key-input" placeholder="Type here..." autocomplete="off">
+        <div id="key-log" class="key-log">—</div>
+      </div>
+    </section>
+
+    <section class="card" id="submit-section">
+      <h2>4. Submit</h2>
+      <p>Fill the form and hit submit. We handle it with JS (no page reload).</p>
+      <form id="demo-form">
+        <label>
+          <span>Name</span>
+          <input type="text" name="name" placeholder="Your name" required>
+        </label>
+        <label>
+          <span>Mood</span>
+          <select name="mood">
+            <option value="">Pick one</option>
+            <option value="good">Good</option>
+            <option value="ok">OK</option>
+            <option value="meh">Meh</option>
+          </select>
+        </label>
+        <button type="submit">Submit</button>
+      </form>
+      <div id="submit-result" class="submit-result" aria-live="polite"></div>
+    </section>
+  </div>
+
+  <script src="events.js"></script>
+</body>
+</html>
